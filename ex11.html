@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercicio11</title>
+</head>
+<body>
+    <script>
+        let numA = parseFloat(prompt("Informe o primeiro valor:"));
+        let numB = parseFloat(prompt("Informe o segundo valor:"));
+        let operacao = parseInt(prompt("Escolha a operação:\n1. Adição\n2. Subtração\n3. Divisão\n4. Multiplicação"));
+
+        let resultado;
+
+        switch (operacao) {
+          case 1:
+            resultado = numA + numB;
+          alert(`Resultado da Adição: ${resultado}`);
+          break;
+        case 2:
+          resultado = numA - numB;
+            alert(`Resultado da Subtração: ${resultado}`);
+            break;
+        case 3:
+            if (numB !== 0) {
+            resultado = numA / numB;
+            alert(`Resultado da Divisão: ${resultado}`);
+            } else {
+            alert("Erro: Divisão por zero não é permitida.");
+            }
+            break;
+        case 4:
+            resultado = numA * numB;
+            alert(`Resultado da Multiplicação: ${resultado}`);
+            break;
+        default:
+            alert("Operação inválida. Escolha um número de 1 a 4.");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercicio 9</title>
+</head>
+<body>
+    <script>
+        const anoAtual = new Date().getFullYear(); // Pega o ano atual dinamicamente
+        let anoNascimento = parseInt(prompt("Digite seu ano de nascimento:"));
+
+        let idade = anoAtual - anoNascimento;
+
+        if (idade >= 16) {
+          alert(`Você tem ${idade} anos. Já pode votar!`);
+        } else {
+          alert(`Você tem ${idade} anos. Você ainda não pode votar.`);
+        }
+    </script>
+</body>
+</html>

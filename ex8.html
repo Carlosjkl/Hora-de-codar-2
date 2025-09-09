@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let n1 = parseFloat(prompt("Informe a primeira nota:"));
+        let n2 = parseFloat(prompt("Informe a segunda nota:"));
+        let n3 = parseFloat(prompt("Informe a terceira nota:"));
+        let n4 = parseFloat(prompt("Informe a quarta nota:"));
+
+        if (n1 > 0 && n1 < 10 && n2 > 0 && n2 < 10 && n3 > 0 && n3 < 10 && n4 > 0 && n4 < 10) {
+          let mediaFinal = (n1 + n2 + n3 + n4) / 4;
+
+          if (mediaFinal > 5) {
+    alert("Você passou no teste. Média: " + mediaFinal.toFixed(2));
+      } else {
+    alert("Tente novamente. Média: " + mediaFinal.toFixed(2));
+      }
+    } else {
+      alert("Tente novamente. Um ou mais valores informados são inválidos.");
+    }
+    </script>
+    
+</body>
+</html>

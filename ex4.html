@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercicio4</title>
+</head>
+<body>
+    <script>
+        let v1 = perseFloat(prompt('Digite um numero:'));
+        let v2 = parseFloat(prompt('Digite outro numero:'));
+        let v3 = parseFloat(prompt('Digite outro numero:'));
+
+        let valores = [v1, v2, v3];
+        valores.sort((a, b) => a - b);
+
+        let somadosmaiores = valores[1] + valores[2];
+
+        alert('A soma dos dois maiores números é: ' + somadosmaiores);
+    </script>
+    
+</body>
+</html>

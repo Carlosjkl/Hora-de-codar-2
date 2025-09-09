@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercicio7</title>
+</head>
+<body>
+    <script>
+        let numerosLidos = [];
+        let somaInferiores = 0;
+
+        for (let i = 0; i < 6; i++) {
+        let numero = parseInt(prompt(`Informe o ${i + 1}º número:`));
+        numerosLidos.push(numero);
+
+        if (numero < 72) {
+        somaInferiores += numero;
+        }
+    }
+
+        alert("Todos os valores informados: " + numerosLidos.join(", "));
+        alert("A soma dos valores inferiores a 72 é: " + somaInferiores);
+    </script> 
+</body>
+</html>
